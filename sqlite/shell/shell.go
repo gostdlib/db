@@ -1,4 +1,5 @@
 // Copyright 2021 Roxy Light
+// Copyright (c) 2026 John Doak <johnsiilver@gmail.com>
 // SPDX-License-Identifier: ISC
 
 // Package shell provides a minimal SQLite REPL, similar to the built-in one.

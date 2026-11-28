@@ -1,4 +1,5 @@
 // Copyright 2023 Roxy Light
+// Copyright (c) 2026 John Doak <johnsiilver@gmail.com>
 // SPDX-License-Identifier: ISC
 
 // Package generateseries provides a port of the [generate_series] table-valued function
